@@ -1,0 +1,25 @@
+[package]
+name = "api"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1", features = ["derive"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
+twilight-gateway = "0.17.0"
+twilight-http = "0.17.0"
+twilight-model = "0.17"
+sqlx = { version = "0.8", features = ["runtime-tokio-rustls", "postgres", "uuid", "chrono", "migrate"] }
+redis = { version = "0.27", features = ["tokio-comp", "aio", "connection-manager"] }
+reqwest = { version = "0.12", features = ["json"] }
+uuid = { version = "1", features = ["v4", "serde"] }
+axum = { version = "0.7", features = ["tokio"] }
+tower-http = { version = "0.5", features = ["trace", "cors", "timeout"] }
+chrono = { version = "0.4", features = ["serde"] }
+anyhow = "1.0.100"
+shared = { path = "../shared" }
+hyper = "1.8.1"
+axum-server = "0.7.3"
+dotenvy = "0.15.7"

@@ -1,0 +1,3 @@
+[workspace]
+members = ["bot", "api", "worker", ".", "migrator"]
+resolver = "2"
